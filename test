@@ -1,0 +1,13 @@
+START
+When user clicks "Add":
+    Get text from input field
+    If text is not empty:
+        Add task to array
+        Save tasks to localStorage (optional)
+        Re-render task list
+
+When user clicks "Delete":
+    Remove selected task from array
+    Update localStorage
+    Re-render task list
+END
